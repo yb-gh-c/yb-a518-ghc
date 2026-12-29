@@ -539,7 +539,7 @@ packages:
     engines: {node: '>=8'}
 
   is-number@7.0.0:
-    resolution: {integrity: sha512-41Cifkg6e8TylSpdtTpeLVMqvSBEVzTttHvERD741+pnZ8ANv0004MRL43QKPDlK9cGvNp6NZWZUBlbGXYxxng==}
+    resolution: {integrity: sha512-S3CGAKrE9wXbgZRm3oHkjwwL2R6bGe3tFHxVSBXalXdDCAfEl4F+Ak7wbJ3LkOtFi+OPZ98Vv059kH74MT8S+g==}
     engines: {node: '>=0.12.0'}
 
   jiti@2.7.0:
