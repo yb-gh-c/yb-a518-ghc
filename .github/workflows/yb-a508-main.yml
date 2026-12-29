@@ -1,0 +1,13 @@
+name: yb-a508-main
+on:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  show:
+    runs-on: ubuntu-latest
+    steps:
+      - name: show
+        run: |
+          echo "message: ${{ github.event.head_commit.message }}"
